@@ -1,21 +1,27 @@
 # Upgrader
 
+**Русский** / [English](readme.en.md)
+
 **Колесо апгрейда монет для Minecraft Bedrock.** Выберите ставку, задайте шанс выигрыша и запустите колесо.
+
+<p align="center">
+  <img src="img/img.png" alt="Колесо апгрейда монет" width="560">
+</p>
 
 ## Быстрый старт
 
-1. Установите Upgrader, EconomyAPI и FormConstructor на сервер Nukkit-MOT.
+1. Установите Upgrader, EconomyAPI и FormConstructor на сервер Nukkit-MOT, Lumi или другой MOT-совместимый форк.
 2. Запустите сервер и примите ресурспак при подключении.
-3. В режиме выживания или приключения введите `/upgrader`. Выберите ставку и множитель или задайте свой шанс.
+3. В режиме выживания или приключения введите `/upgrader`.
 
-Кнопка с молнией включает быстрый режим.
+> В творческом режиме Bedrock открывает редактор NPC, поэтому меню апгрейдера недоступно.
 
 ## Настройки
 
 Основные параметры в `plugins/Upgrader/config.yml`.
 
 ```yaml
-# Язык меню. rus — русский, eng — английский.
+# Язык меню. rus - русский, eng - английский.
 language: "rus"
 
 # Пауза между открытиями меню в секундах.
@@ -45,9 +51,3 @@ animation:
 ## Автор
 
 **SocialMoods** · [Telegram @socialmoods](https://t.me/socialmoods) · Discord `socialmoods`
-
-## Скриншот
-
-<p align="center">
-  <img src="img/img.png" alt="Колесо апгрейда монет" width="560">
-</p>
