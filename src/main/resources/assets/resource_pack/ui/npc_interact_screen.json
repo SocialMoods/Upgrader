@@ -1,0 +1,65 @@
+{
+  "namespace": "npc_interact",
+  "npc_screen_contents": {
+    "controls": [
+      {
+        "vanilla": {
+          "bindings": [
+            {
+              "binding_name": "#title_text",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "((#title_text - '§u§p§g§1' - ' [upg1]' - '§u§p§g§2' - ' [upg2]') = #title_text)",
+              "target_property_name": "#visible"
+            }
+          ],
+          "controls": [
+            {
+              "student@common_dialogs.form_fitting_main_panel_no_buttons": {
+                "$child_control": "npc_interact.student_view_content",
+                "$custom_background": "common_dialogs.dialog_background_opaque_with_child",
+                "$panel_size": [
+                  320,
+                  "100%cm"
+                ],
+                "$show_close_button": false,
+                "$text_name": "#title_text",
+                "$title_panel": "common_dialogs.standard_title_label",
+                "$title_text_binding_type": "global",
+                "bindings": [
+                  {
+                    "binding_name": "#student_view_visible",
+                    "binding_name_override": "#visible",
+                    "binding_type": "global"
+                  }
+                ],
+                "size": "$panel_size"
+              }
+            },
+            {
+              "npc_screen_close@npc_interact.close_text": {
+                "anchor_from": "bottom_left",
+                "anchor_to": "bottom_left",
+                "offset": [
+                  20,
+                  0
+                ]
+              }
+            }
+          ],
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "type": "panel"
+        }
+      },
+      {
+        "upgrader@upgrader.menu_screen": {}
+      }
+    ],
+    "type": "panel"
+  }
+}

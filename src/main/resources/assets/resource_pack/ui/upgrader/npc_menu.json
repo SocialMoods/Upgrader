@@ -1,0 +1,3633 @@
+{
+  "close_slot": {
+    "anchor_from": "top_right",
+    "anchor_to": "top_right",
+    "collection_name": "student_buttons_collection",
+    "controls": [
+      {
+        "slot": {
+          "collection_index": 14,
+          "controls": [
+            {
+              "btn@common.button": {
+                "$pressed_button_name": "button.student_button",
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "bindings": [
+                  {
+                    "binding_collection_name": "student_buttons_collection",
+                    "binding_collection_prefix": "student_buttons",
+                    "binding_type": "collection_details"
+                  }
+                ],
+                "button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "mapping_type": "pressed",
+                    "to_button_id": "button.student_button"
+                  },
+                  {
+                    "from_button_id": "button.menu_ok",
+                    "mapping_type": "focused",
+                    "to_button_id": "button.student_button"
+                  },
+                  {
+                    "from_button_id": "button.menu_exit",
+                    "mapping_type": "global",
+                    "to_button_id": "button.student_button"
+                  },
+                  {
+                    "from_button_id": "button.menu_cancel",
+                    "mapping_type": "global",
+                    "to_button_id": "button.student_button"
+                  }
+                ],
+                "controls": [
+                  {
+                    "default": {
+                      "texture": "textures/ui/upgrader/buttons/close_default",
+                      "type": "image"
+                    }
+                  },
+                  {
+                    "hover": {
+                      "texture": "textures/ui/upgrader/buttons/close_hover",
+                      "type": "image"
+                    }
+                  },
+                  {
+                    "pressed": {
+                      "texture": "textures/ui/upgrader/buttons/close_pressed",
+                      "type": "image"
+                    }
+                  }
+                ],
+                "size": [
+                  10,
+                  10
+                ]
+              }
+            }
+          ],
+          "size": [
+            10,
+            10
+          ],
+          "type": "panel"
+        }
+      }
+    ],
+    "layer": 12,
+    "offset": [
+      5,
+      -5
+    ],
+    "orientation": "vertical",
+    "size": [
+      10,
+      10
+    ],
+    "type": "stack_panel"
+  },
+  "column_left": {
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "controls": [
+      {
+        "bg": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "layer": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "texture": "textures/ui/upgrader/panel/card_bg",
+          "type": "image"
+        }
+      },
+      {
+        "title": {
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "color": [
+            0.86,
+            0.87,
+            0.9
+          ],
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            0,
+            1
+          ],
+          "shadow": true,
+          "size": [
+            "100%",
+            10
+          ],
+          "text": "БАЛАНС",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "box": {
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "layer": 2,
+          "offset": [
+            0,
+            14
+          ],
+          "size": [
+            68,
+            26
+          ],
+          "texture": "textures/ui/upgrader/buttons/btn_dark",
+          "type": "image"
+        }
+      },
+      {
+        "value@upgrader.value_top": {}
+      },
+      {
+        "bets@upgrader_slots.bet_list": {}
+      }
+    ],
+    "offset": [
+      6,
+      6
+    ],
+    "size": [
+      76,
+      178
+    ],
+    "type": "panel"
+  },
+  "column_right": {
+    "anchor_from": "top_right",
+    "anchor_to": "top_right",
+    "controls": [
+      {
+        "bg": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "layer": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "texture": "textures/ui/upgrader/panel/card_bg",
+          "type": "image"
+        }
+      },
+      {
+        "title": {
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "color": [
+            0.86,
+            0.87,
+            0.9
+          ],
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            0,
+            1
+          ],
+          "shadow": true,
+          "size": [
+            "100%",
+            10
+          ],
+          "text": "ВЫИГРЫШ",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "box": {
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "layer": 2,
+          "offset": [
+            0,
+            14
+          ],
+          "size": [
+            68,
+            26
+          ],
+          "texture": "textures/ui/upgrader/buttons/btn_dark",
+          "type": "image"
+        }
+      },
+      {
+        "value@upgrader.value_bottom": {}
+      },
+      {
+        "mults@upgrader_slots.mult_list": {}
+      }
+    ],
+    "offset": [
+      -6,
+      6
+    ],
+    "size": [
+      76,
+      178
+    ],
+    "type": "panel"
+  },
+  "fast_slot": {
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "collection_name": "student_buttons_collection",
+    "controls": [
+      {
+        "slot": {
+          "collection_index": 15,
+          "controls": [
+            {
+              "vis": {
+                "bindings": [
+                  {
+                    "binding_name": "#dialogtext",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#dialogtext - '§q§b§0' - '§q§b§1') = #dialogtext))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "controls": [
+                  {
+                    "btn@common.button": {
+                      "$pressed_button_name": "button.student_button",
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "bindings": [
+                        {
+                          "binding_collection_name": "student_buttons_collection",
+                          "binding_collection_prefix": "student_buttons",
+                          "binding_type": "collection_details"
+                        }
+                      ],
+                      "controls": [
+                        {
+                          "default": {
+                            "controls": [
+                              {
+                                "off": {
+                                  "anchor_from": "center",
+                                  "anchor_to": "center",
+                                  "bindings": [
+                                    {
+                                      "binding_name": "#dialogtext",
+                                      "binding_type": "global"
+                                    },
+                                    {
+                                      "binding_type": "view",
+                                      "source_property_name": "((#dialogtext - '§q§b§1') = #dialogtext)",
+                                      "target_property_name": "#visible"
+                                    }
+                                  ],
+                                  "layer": 1,
+                                  "offset": [
+                                    0,
+                                    0
+                                  ],
+                                  "size": [
+                                    26,
+                                    26
+                                  ],
+                                  "texture": "textures/ui/upgrader/buttons/fast_off",
+                                  "type": "image"
+                                }
+                              },
+                              {
+                                "on": {
+                                  "anchor_from": "center",
+                                  "anchor_to": "center",
+                                  "bindings": [
+                                    {
+                                      "binding_name": "#dialogtext",
+                                      "binding_type": "global"
+                                    },
+                                    {
+                                      "binding_type": "view",
+                                      "source_property_name": "(not ((#dialogtext - '§q§b§1') = #dialogtext))",
+                                      "target_property_name": "#visible"
+                                    }
+                                  ],
+                                  "layer": 1,
+                                  "offset": [
+                                    0,
+                                    0
+                                  ],
+                                  "size": [
+                                    26,
+                                    26
+                                  ],
+                                  "texture": "textures/ui/upgrader/buttons/fast_on",
+                                  "type": "image"
+                                }
+                              }
+                            ],
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "type": "panel"
+                          }
+                        },
+                        {
+                          "hover": {
+                            "controls": [
+                              {
+                                "off": {
+                                  "anchor_from": "center",
+                                  "anchor_to": "center",
+                                  "bindings": [
+                                    {
+                                      "binding_name": "#dialogtext",
+                                      "binding_type": "global"
+                                    },
+                                    {
+                                      "binding_type": "view",
+                                      "source_property_name": "((#dialogtext - '§q§b§1') = #dialogtext)",
+                                      "target_property_name": "#visible"
+                                    }
+                                  ],
+                                  "layer": 1,
+                                  "offset": [
+                                    0,
+                                    0
+                                  ],
+                                  "size": [
+                                    28,
+                                    28
+                                  ],
+                                  "texture": "textures/ui/upgrader/buttons/fast_off_hover",
+                                  "type": "image"
+                                }
+                              },
+                              {
+                                "on": {
+                                  "anchor_from": "center",
+                                  "anchor_to": "center",
+                                  "bindings": [
+                                    {
+                                      "binding_name": "#dialogtext",
+                                      "binding_type": "global"
+                                    },
+                                    {
+                                      "binding_type": "view",
+                                      "source_property_name": "(not ((#dialogtext - '§q§b§1') = #dialogtext))",
+                                      "target_property_name": "#visible"
+                                    }
+                                  ],
+                                  "layer": 1,
+                                  "offset": [
+                                    0,
+                                    0
+                                  ],
+                                  "size": [
+                                    28,
+                                    28
+                                  ],
+                                  "texture": "textures/ui/upgrader/buttons/fast_on_hover",
+                                  "type": "image"
+                                }
+                              }
+                            ],
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "type": "panel"
+                          }
+                        },
+                        {
+                          "pressed": {
+                            "controls": [
+                              {
+                                "off": {
+                                  "anchor_from": "center",
+                                  "anchor_to": "center",
+                                  "bindings": [
+                                    {
+                                      "binding_name": "#dialogtext",
+                                      "binding_type": "global"
+                                    },
+                                    {
+                                      "binding_type": "view",
+                                      "source_property_name": "((#dialogtext - '§q§b§1') = #dialogtext)",
+                                      "target_property_name": "#visible"
+                                    }
+                                  ],
+                                  "layer": 1,
+                                  "offset": [
+                                    0,
+                                    0
+                                  ],
+                                  "size": [
+                                    26,
+                                    26
+                                  ],
+                                  "texture": "textures/ui/upgrader/buttons/fast_off_pressed",
+                                  "type": "image"
+                                }
+                              },
+                              {
+                                "on": {
+                                  "anchor_from": "center",
+                                  "anchor_to": "center",
+                                  "bindings": [
+                                    {
+                                      "binding_name": "#dialogtext",
+                                      "binding_type": "global"
+                                    },
+                                    {
+                                      "binding_type": "view",
+                                      "source_property_name": "(not ((#dialogtext - '§q§b§1') = #dialogtext))",
+                                      "target_property_name": "#visible"
+                                    }
+                                  ],
+                                  "layer": 1,
+                                  "offset": [
+                                    0,
+                                    0
+                                  ],
+                                  "size": [
+                                    26,
+                                    26
+                                  ],
+                                  "texture": "textures/ui/upgrader/buttons/fast_on_pressed",
+                                  "type": "image"
+                                }
+                              }
+                            ],
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "type": "panel"
+                          }
+                        }
+                      ],
+                      "size": [
+                        26,
+                        26
+                      ]
+                    }
+                  }
+                ],
+                "size": [
+                  26,
+                  26
+                ],
+                "type": "panel"
+              }
+            }
+          ],
+          "size": [
+            26,
+            26
+          ],
+          "type": "panel"
+        }
+      }
+    ],
+    "layer": 4,
+    "offset": [
+      44.5,
+      148
+    ],
+    "orientation": "vertical",
+    "size": [
+      26,
+      26
+    ],
+    "type": "stack_panel"
+  },
+  "header": {
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "controls": [
+      {
+        "scribble": {
+          "alpha": 0.55,
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "layer": 1,
+          "offset": [
+            0,
+            5
+          ],
+          "size": [
+            112,
+            37
+          ],
+          "texture": "textures/ui/upgrader/panel/scribble",
+          "type": "image"
+        }
+      },
+      {
+        "title": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "layer": 2,
+          "offset": [
+            0,
+            2
+          ],
+          "size": [
+            68,
+            28
+          ],
+          "texture": "textures/ui/upgrader/panel/title",
+          "type": "image"
+        }
+      }
+    ],
+    "layer": 1,
+    "offset": [
+      0,
+      -2
+    ],
+    "size": [
+      112,
+      42
+    ],
+    "type": "panel"
+  },
+  "menu_screen": {
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "bindings": [
+      {
+        "binding_name": "#title_text",
+        "binding_type": "global"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(not ((#title_text - '§u§p§g§1' - ' [upg1]' - '§u§p§g§2' - ' [upg2]') = #title_text))",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "bg": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "layer": 0,
+          "offset": [
+            0,
+            0
+          ],
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "texture": "textures/ui/upgrader/panel/panel_bg",
+          "type": "image"
+        }
+      },
+      {
+        "header@upgrader.header": {}
+      },
+      {
+        "cover@upgrader.spin_cover": {}
+      },
+      {
+        "close@upgrader.close_slot": {}
+      },
+      {
+        "left@upgrader.column_left": {}
+      },
+      {
+        "right@upgrader.column_right": {}
+      },
+      {
+        "wheel": {
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "controls": [
+            {
+              "glow": {
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "bindings": [
+                  {
+                    "binding_name": "#dialogtext",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_name": "#title_text",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "((not ((#title_text - '§u§p§g§2' - ' [upg2]') = #title_text)) and (not ((#dialogtext - '§j§1§m' - 'w1 ') = #dialogtext)))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "controls": [
+                  {
+                    "g1": {
+                      "alpha": 0.05,
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "bindings": [
+                        {
+                          "binding_name": "#dialogtext",
+                          "binding_type": "global"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "(not ((#dialogtext - '§q§e§0§1') = #dialogtext))",
+                          "target_property_name": "#visible"
+                        }
+                      ],
+                      "controls": [
+                        {
+                          "img": {
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 0,
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "texture": "textures/ui/upgrader/wheel/glow",
+                            "type": "image"
+                          }
+                        }
+                      ],
+                      "propagate_alpha": true,
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "type": "panel"
+                    }
+                  },
+                  {
+                    "g2": {
+                      "alpha": 0.1,
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "bindings": [
+                        {
+                          "binding_name": "#dialogtext",
+                          "binding_type": "global"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "(not ((#dialogtext - '§q§e§0§2') = #dialogtext))",
+                          "target_property_name": "#visible"
+                        }
+                      ],
+                      "controls": [
+                        {
+                          "img": {
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 0,
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "texture": "textures/ui/upgrader/wheel/glow",
+                            "type": "image"
+                          }
+                        }
+                      ],
+                      "propagate_alpha": true,
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "type": "panel"
+                    }
+                  },
+                  {
+                    "g3": {
+                      "alpha": 0.15,
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "bindings": [
+                        {
+                          "binding_name": "#dialogtext",
+                          "binding_type": "global"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "(not ((#dialogtext - '§q§e§0§3') = #dialogtext))",
+                          "target_property_name": "#visible"
+                        }
+                      ],
+                      "controls": [
+                        {
+                          "img": {
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 0,
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "texture": "textures/ui/upgrader/wheel/glow",
+                            "type": "image"
+                          }
+                        }
+                      ],
+                      "propagate_alpha": true,
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "type": "panel"
+                    }
+                  },
+                  {
+                    "g4": {
+                      "alpha": 0.2,
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "bindings": [
+                        {
+                          "binding_name": "#dialogtext",
+                          "binding_type": "global"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "(not ((#dialogtext - '§q§e§0§4') = #dialogtext))",
+                          "target_property_name": "#visible"
+                        }
+                      ],
+                      "controls": [
+                        {
+                          "img": {
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 0,
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "texture": "textures/ui/upgrader/wheel/glow",
+                            "type": "image"
+                          }
+                        }
+                      ],
+                      "propagate_alpha": true,
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "type": "panel"
+                    }
+                  },
+                  {
+                    "g5": {
+                      "alpha": 0.25,
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "bindings": [
+                        {
+                          "binding_name": "#dialogtext",
+                          "binding_type": "global"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "(not ((#dialogtext - '§q§e§0§5') = #dialogtext))",
+                          "target_property_name": "#visible"
+                        }
+                      ],
+                      "controls": [
+                        {
+                          "img": {
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 0,
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "texture": "textures/ui/upgrader/wheel/glow",
+                            "type": "image"
+                          }
+                        }
+                      ],
+                      "propagate_alpha": true,
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "type": "panel"
+                    }
+                  },
+                  {
+                    "g6": {
+                      "alpha": 0.3,
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "bindings": [
+                        {
+                          "binding_name": "#dialogtext",
+                          "binding_type": "global"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "(not ((#dialogtext - '§q§e§0§6') = #dialogtext))",
+                          "target_property_name": "#visible"
+                        }
+                      ],
+                      "controls": [
+                        {
+                          "img": {
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 0,
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "texture": "textures/ui/upgrader/wheel/glow",
+                            "type": "image"
+                          }
+                        }
+                      ],
+                      "propagate_alpha": true,
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "type": "panel"
+                    }
+                  },
+                  {
+                    "g7": {
+                      "alpha": 0.35,
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "bindings": [
+                        {
+                          "binding_name": "#dialogtext",
+                          "binding_type": "global"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "(not ((#dialogtext - '§q§e§0§7') = #dialogtext))",
+                          "target_property_name": "#visible"
+                        }
+                      ],
+                      "controls": [
+                        {
+                          "img": {
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 0,
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "texture": "textures/ui/upgrader/wheel/glow",
+                            "type": "image"
+                          }
+                        }
+                      ],
+                      "propagate_alpha": true,
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "type": "panel"
+                    }
+                  },
+                  {
+                    "g8": {
+                      "alpha": 0.4,
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "bindings": [
+                        {
+                          "binding_name": "#dialogtext",
+                          "binding_type": "global"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "(not ((#dialogtext - '§q§e§0§8') = #dialogtext))",
+                          "target_property_name": "#visible"
+                        }
+                      ],
+                      "controls": [
+                        {
+                          "img": {
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 0,
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "texture": "textures/ui/upgrader/wheel/glow",
+                            "type": "image"
+                          }
+                        }
+                      ],
+                      "propagate_alpha": true,
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "type": "panel"
+                    }
+                  },
+                  {
+                    "g9": {
+                      "alpha": 0.45,
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "bindings": [
+                        {
+                          "binding_name": "#dialogtext",
+                          "binding_type": "global"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "(not ((#dialogtext - '§q§e§0§9') = #dialogtext))",
+                          "target_property_name": "#visible"
+                        }
+                      ],
+                      "controls": [
+                        {
+                          "img": {
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 0,
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "texture": "textures/ui/upgrader/wheel/glow",
+                            "type": "image"
+                          }
+                        }
+                      ],
+                      "propagate_alpha": true,
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "type": "panel"
+                    }
+                  },
+                  {
+                    "g10": {
+                      "alpha": 0.5,
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "bindings": [
+                        {
+                          "binding_name": "#dialogtext",
+                          "binding_type": "global"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "(not ((#dialogtext - '§q§e§1§0') = #dialogtext))",
+                          "target_property_name": "#visible"
+                        }
+                      ],
+                      "controls": [
+                        {
+                          "img": {
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 0,
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "texture": "textures/ui/upgrader/wheel/glow",
+                            "type": "image"
+                          }
+                        }
+                      ],
+                      "propagate_alpha": true,
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "type": "panel"
+                    }
+                  },
+                  {
+                    "g11": {
+                      "alpha": 0.55,
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "bindings": [
+                        {
+                          "binding_name": "#dialogtext",
+                          "binding_type": "global"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "(not ((#dialogtext - '§q§e§1§1') = #dialogtext))",
+                          "target_property_name": "#visible"
+                        }
+                      ],
+                      "controls": [
+                        {
+                          "img": {
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 0,
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "texture": "textures/ui/upgrader/wheel/glow",
+                            "type": "image"
+                          }
+                        }
+                      ],
+                      "propagate_alpha": true,
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "type": "panel"
+                    }
+                  },
+                  {
+                    "g12": {
+                      "alpha": 0.6,
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "bindings": [
+                        {
+                          "binding_name": "#dialogtext",
+                          "binding_type": "global"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "(not ((#dialogtext - '§q§e§1§2') = #dialogtext))",
+                          "target_property_name": "#visible"
+                        }
+                      ],
+                      "controls": [
+                        {
+                          "img": {
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 0,
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "texture": "textures/ui/upgrader/wheel/glow",
+                            "type": "image"
+                          }
+                        }
+                      ],
+                      "propagate_alpha": true,
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "type": "panel"
+                    }
+                  },
+                  {
+                    "g13": {
+                      "alpha": 0.65,
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "bindings": [
+                        {
+                          "binding_name": "#dialogtext",
+                          "binding_type": "global"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "(not ((#dialogtext - '§q§e§1§3') = #dialogtext))",
+                          "target_property_name": "#visible"
+                        }
+                      ],
+                      "controls": [
+                        {
+                          "img": {
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 0,
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "texture": "textures/ui/upgrader/wheel/glow",
+                            "type": "image"
+                          }
+                        }
+                      ],
+                      "propagate_alpha": true,
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "type": "panel"
+                    }
+                  },
+                  {
+                    "g14": {
+                      "alpha": 0.7,
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "bindings": [
+                        {
+                          "binding_name": "#dialogtext",
+                          "binding_type": "global"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "(not ((#dialogtext - '§q§e§1§4') = #dialogtext))",
+                          "target_property_name": "#visible"
+                        }
+                      ],
+                      "controls": [
+                        {
+                          "img": {
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 0,
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "texture": "textures/ui/upgrader/wheel/glow",
+                            "type": "image"
+                          }
+                        }
+                      ],
+                      "propagate_alpha": true,
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "type": "panel"
+                    }
+                  },
+                  {
+                    "g15": {
+                      "alpha": 0.75,
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "bindings": [
+                        {
+                          "binding_name": "#dialogtext",
+                          "binding_type": "global"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "(not ((#dialogtext - '§q§e§1§5') = #dialogtext))",
+                          "target_property_name": "#visible"
+                        }
+                      ],
+                      "controls": [
+                        {
+                          "img": {
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 0,
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "texture": "textures/ui/upgrader/wheel/glow",
+                            "type": "image"
+                          }
+                        }
+                      ],
+                      "propagate_alpha": true,
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "type": "panel"
+                    }
+                  },
+                  {
+                    "g16": {
+                      "alpha": 0.8,
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "bindings": [
+                        {
+                          "binding_name": "#dialogtext",
+                          "binding_type": "global"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "(not ((#dialogtext - '§q§e§1§6') = #dialogtext))",
+                          "target_property_name": "#visible"
+                        }
+                      ],
+                      "controls": [
+                        {
+                          "img": {
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 0,
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "texture": "textures/ui/upgrader/wheel/glow",
+                            "type": "image"
+                          }
+                        }
+                      ],
+                      "propagate_alpha": true,
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "type": "panel"
+                    }
+                  },
+                  {
+                    "g17": {
+                      "alpha": 0.85,
+                      "anchor_from": "center",
+                      "anchor_to": "center",
+                      "bindings": [
+                        {
+                          "binding_name": "#dialogtext",
+                          "binding_type": "global"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "(not ((#dialogtext - '§q§e§1§7') = #dialogtext))",
+                          "target_property_name": "#visible"
+                        }
+                      ],
+                      "controls": [
+                        {
+                          "img": {
+                            "anchor_from": "center",
+                            "anchor_to": "center",
+                            "layer": 0,
+                            "offset": [
+                              0,
+                              0
+                            ],
+                            "size": [
+                              "100%",
+                              "100%"
+                            ],
+                            "texture": "textures/ui/upgrader/wheel/glow",
+                            "type": "image"
+                          }
+                        }
+                      ],
+                      "propagate_alpha": true,
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "type": "panel"
+                    }
+                  }
+                ],
+                "layer": 0,
+                "size": [
+                  128,
+                  128
+                ],
+                "type": "panel"
+              }
+            },
+            {
+              "ring": {
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": 1,
+                "offset": [
+                  0,
+                  0
+                ],
+                "size": [
+                  104,
+                  104
+                ],
+                "texture": "textures/ui/upgrader/wheel/ring_track",
+                "type": "image"
+              }
+            },
+            {
+              "sec_5": {
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "bindings": [
+                  {
+                    "binding_name": "#dialogtext",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#dialogtext - '§c§0§5§h' - 'c05 ') = #dialogtext))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "layer": 2,
+                "offset": [
+                  0,
+                  0
+                ],
+                "size": [
+                  104,
+                  104
+                ],
+                "texture": "textures/ui/upgrader/wheel/sectors",
+                "type": "image",
+                "uv": [
+                  0,
+                  0
+                ],
+                "uv_size": [
+                  208,
+                  208
+                ]
+              }
+            },
+            {
+              "sec_10": {
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "bindings": [
+                  {
+                    "binding_name": "#dialogtext",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#dialogtext - '§c§1§0§h' - 'c10 ') = #dialogtext))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "layer": 2,
+                "offset": [
+                  0,
+                  0
+                ],
+                "size": [
+                  104,
+                  104
+                ],
+                "texture": "textures/ui/upgrader/wheel/sectors",
+                "type": "image",
+                "uv": [
+                  208,
+                  0
+                ],
+                "uv_size": [
+                  208,
+                  208
+                ]
+              }
+            },
+            {
+              "sec_15": {
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "bindings": [
+                  {
+                    "binding_name": "#dialogtext",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#dialogtext - '§c§1§5§h' - 'c15 ') = #dialogtext))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "layer": 2,
+                "offset": [
+                  0,
+                  0
+                ],
+                "size": [
+                  104,
+                  104
+                ],
+                "texture": "textures/ui/upgrader/wheel/sectors",
+                "type": "image",
+                "uv": [
+                  416,
+                  0
+                ],
+                "uv_size": [
+                  208,
+                  208
+                ]
+              }
+            },
+            {
+              "sec_20": {
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "bindings": [
+                  {
+                    "binding_name": "#dialogtext",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#dialogtext - '§c§2§0§h' - 'c20 ') = #dialogtext))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "layer": 2,
+                "offset": [
+                  0,
+                  0
+                ],
+                "size": [
+                  104,
+                  104
+                ],
+                "texture": "textures/ui/upgrader/wheel/sectors",
+                "type": "image",
+                "uv": [
+                  624,
+                  0
+                ],
+                "uv_size": [
+                  208,
+                  208
+                ]
+              }
+            },
+            {
+              "sec_25": {
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "bindings": [
+                  {
+                    "binding_name": "#dialogtext",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#dialogtext - '§c§2§5§h' - 'c25 ') = #dialogtext))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "layer": 2,
+                "offset": [
+                  0,
+                  0
+                ],
+                "size": [
+                  104,
+                  104
+                ],
+                "texture": "textures/ui/upgrader/wheel/sectors",
+                "type": "image",
+                "uv": [
+                  832,
+                  0
+                ],
+                "uv_size": [
+                  208,
+                  208
+                ]
+              }
+            },
+            {
+              "sec_30": {
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "bindings": [
+                  {
+                    "binding_name": "#dialogtext",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#dialogtext - '§c§3§0§h' - 'c30 ') = #dialogtext))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "layer": 2,
+                "offset": [
+                  0,
+                  0
+                ],
+                "size": [
+                  104,
+                  104
+                ],
+                "texture": "textures/ui/upgrader/wheel/sectors",
+                "type": "image",
+                "uv": [
+                  0,
+                  208
+                ],
+                "uv_size": [
+                  208,
+                  208
+                ]
+              }
+            },
+            {
+              "sec_35": {
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "bindings": [
+                  {
+                    "binding_name": "#dialogtext",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#dialogtext - '§c§3§5§h' - 'c35 ') = #dialogtext))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "layer": 2,
+                "offset": [
+                  0,
+                  0
+                ],
+                "size": [
+                  104,
+                  104
+                ],
+                "texture": "textures/ui/upgrader/wheel/sectors",
+                "type": "image",
+                "uv": [
+                  208,
+                  208
+                ],
+                "uv_size": [
+                  208,
+                  208
+                ]
+              }
+            },
+            {
+              "sec_40": {
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "bindings": [
+                  {
+                    "binding_name": "#dialogtext",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#dialogtext - '§c§4§0§h' - 'c40 ') = #dialogtext))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "layer": 2,
+                "offset": [
+                  0,
+                  0
+                ],
+                "size": [
+                  104,
+                  104
+                ],
+                "texture": "textures/ui/upgrader/wheel/sectors",
+                "type": "image",
+                "uv": [
+                  416,
+                  208
+                ],
+                "uv_size": [
+                  208,
+                  208
+                ]
+              }
+            },
+            {
+              "sec_45": {
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "bindings": [
+                  {
+                    "binding_name": "#dialogtext",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#dialogtext - '§c§4§5§h' - 'c45 ') = #dialogtext))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "layer": 2,
+                "offset": [
+                  0,
+                  0
+                ],
+                "size": [
+                  104,
+                  104
+                ],
+                "texture": "textures/ui/upgrader/wheel/sectors",
+                "type": "image",
+                "uv": [
+                  624,
+                  208
+                ],
+                "uv_size": [
+                  208,
+                  208
+                ]
+              }
+            },
+            {
+              "sec_50": {
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "bindings": [
+                  {
+                    "binding_name": "#dialogtext",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#dialogtext - '§c§5§0§h' - 'c50 ') = #dialogtext))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "layer": 2,
+                "offset": [
+                  0,
+                  0
+                ],
+                "size": [
+                  104,
+                  104
+                ],
+                "texture": "textures/ui/upgrader/wheel/sectors",
+                "type": "image",
+                "uv": [
+                  832,
+                  208
+                ],
+                "uv_size": [
+                  208,
+                  208
+                ]
+              }
+            },
+            {
+              "sec_55": {
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "bindings": [
+                  {
+                    "binding_name": "#dialogtext",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#dialogtext - '§c§5§5§h' - 'c55 ') = #dialogtext))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "layer": 2,
+                "offset": [
+                  0,
+                  0
+                ],
+                "size": [
+                  104,
+                  104
+                ],
+                "texture": "textures/ui/upgrader/wheel/sectors",
+                "type": "image",
+                "uv": [
+                  0,
+                  416
+                ],
+                "uv_size": [
+                  208,
+                  208
+                ]
+              }
+            },
+            {
+              "sec_60": {
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "bindings": [
+                  {
+                    "binding_name": "#dialogtext",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#dialogtext - '§c§6§0§h' - 'c60 ') = #dialogtext))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "layer": 2,
+                "offset": [
+                  0,
+                  0
+                ],
+                "size": [
+                  104,
+                  104
+                ],
+                "texture": "textures/ui/upgrader/wheel/sectors",
+                "type": "image",
+                "uv": [
+                  208,
+                  416
+                ],
+                "uv_size": [
+                  208,
+                  208
+                ]
+              }
+            },
+            {
+              "sec_65": {
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "bindings": [
+                  {
+                    "binding_name": "#dialogtext",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#dialogtext - '§c§6§5§h' - 'c65 ') = #dialogtext))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "layer": 2,
+                "offset": [
+                  0,
+                  0
+                ],
+                "size": [
+                  104,
+                  104
+                ],
+                "texture": "textures/ui/upgrader/wheel/sectors",
+                "type": "image",
+                "uv": [
+                  416,
+                  416
+                ],
+                "uv_size": [
+                  208,
+                  208
+                ]
+              }
+            },
+            {
+              "sec_70": {
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "bindings": [
+                  {
+                    "binding_name": "#dialogtext",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#dialogtext - '§c§7§0§h' - 'c70 ') = #dialogtext))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "layer": 2,
+                "offset": [
+                  0,
+                  0
+                ],
+                "size": [
+                  104,
+                  104
+                ],
+                "texture": "textures/ui/upgrader/wheel/sectors",
+                "type": "image",
+                "uv": [
+                  624,
+                  416
+                ],
+                "uv_size": [
+                  208,
+                  208
+                ]
+              }
+            },
+            {
+              "sec_75": {
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "bindings": [
+                  {
+                    "binding_name": "#dialogtext",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#dialogtext - '§c§7§5§h' - 'c75 ') = #dialogtext))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "layer": 2,
+                "offset": [
+                  0,
+                  0
+                ],
+                "size": [
+                  104,
+                  104
+                ],
+                "texture": "textures/ui/upgrader/wheel/sectors",
+                "type": "image",
+                "uv": [
+                  832,
+                  416
+                ],
+                "uv_size": [
+                  208,
+                  208
+                ]
+              }
+            },
+            {
+              "sec_80": {
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "bindings": [
+                  {
+                    "binding_name": "#dialogtext",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#dialogtext - '§c§8§0§h' - 'c80 ') = #dialogtext))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "layer": 2,
+                "offset": [
+                  0,
+                  0
+                ],
+                "size": [
+                  104,
+                  104
+                ],
+                "texture": "textures/ui/upgrader/wheel/sectors",
+                "type": "image",
+                "uv": [
+                  0,
+                  624
+                ],
+                "uv_size": [
+                  208,
+                  208
+                ]
+              }
+            },
+            {
+              "sec_85": {
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "bindings": [
+                  {
+                    "binding_name": "#dialogtext",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#dialogtext - '§c§8§5§h' - 'c85 ') = #dialogtext))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "layer": 2,
+                "offset": [
+                  0,
+                  0
+                ],
+                "size": [
+                  104,
+                  104
+                ],
+                "texture": "textures/ui/upgrader/wheel/sectors",
+                "type": "image",
+                "uv": [
+                  208,
+                  624
+                ],
+                "uv_size": [
+                  208,
+                  208
+                ]
+              }
+            },
+            {
+              "sec_90": {
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "bindings": [
+                  {
+                    "binding_name": "#dialogtext",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#dialogtext - '§c§9§0§h' - 'c90 ') = #dialogtext))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "layer": 2,
+                "offset": [
+                  0,
+                  0
+                ],
+                "size": [
+                  104,
+                  104
+                ],
+                "texture": "textures/ui/upgrader/wheel/sectors",
+                "type": "image",
+                "uv": [
+                  416,
+                  624
+                ],
+                "uv_size": [
+                  208,
+                  208
+                ]
+              }
+            },
+            {
+              "center_idle@upgrader_wheel.center_idle": {}
+            },
+            {
+              "center_spin@upgrader_wheel.center_spin": {}
+            },
+            {
+              "result_spin@upgrader_wheel.result_spin": {}
+            },
+            {
+              "park@upgrader_wheel.park": {}
+            },
+            {
+              "spin_arrows@upgrader_wheel.spin_arrows": {}
+            }
+          ],
+          "layer": 5,
+          "offset": [
+            0,
+            36
+          ],
+          "size": [
+            104,
+            104
+          ],
+          "type": "panel"
+        }
+      },
+      {
+        "start@upgrader_slots.start_slot": {}
+      },
+      {
+        "caption": {
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "color": [
+            0.62,
+            0.63,
+            0.66
+          ],
+          "font_size": "small",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            0,
+            176
+          ],
+          "shadow": true,
+          "size": [
+            180,
+            8
+          ],
+          "text": "БОЛЬШОЙ РИСК - БОЛЬШОЙ КУШ",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "fast@upgrader.fast_slot": {}
+      }
+    ],
+    "max_size": [
+      288,
+      190
+    ],
+    "size": [
+      "100% - 6px",
+      190
+    ],
+    "type": "panel"
+  },
+  "namespace": "upgrader",
+  "spin_cover": {
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "bindings": [
+      {
+        "binding_name": "#dialogtext",
+        "binding_type": "global"
+      },
+      {
+        "binding_name": "#title_text",
+        "binding_type": "global"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "((not ((#title_text - '§u§p§g§2' - ' [upg2]') = #title_text)) and (not ((#dialogtext - '§q§p§1') = #dialogtext)))",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "eat@common.button": {
+          "$pressed_button_name": "button.upgrader_ignore",
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "layer": 1,
+          "size": [
+            "100%",
+            "100% - 24px"
+          ],
+          "sound_name": "note.bass",
+          "sound_pitch": 0.8,
+          "sound_volume": 0.55,
+          "offset": [
+            0,
+            24
+          ]
+        }
+      },
+      {
+        "busy@upgrader_slots.start_busy": {
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "layer": 2,
+          "offset": [
+            0,
+            148
+          ]
+        }
+      }
+    ],
+    "layer": 11,
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "type": "panel"
+  },
+  "value_bottom": {
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "controls": [
+      {
+        "fit_0": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#dialogtext - '§e§0§r' - ' y0 ') = #dialogtext))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 2.2,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#dialogtext",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "fit_1": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#dialogtext - '§e§1§r' - ' y1 ') = #dialogtext))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 2.2,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            2,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#dialogtext",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "fit_2": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#dialogtext - '§e§2§r' - ' y2 ') = #dialogtext))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 1.9,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1.6,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#dialogtext",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "fit_3": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#dialogtext - '§e§3§r' - ' y3 ') = #dialogtext))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 1.61,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1.6,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#dialogtext",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "fit_4": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#dialogtext - '§e§4§r' - ' y4 ') = #dialogtext))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 1.3,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1.6,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#dialogtext",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "fit_5": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#dialogtext - '§e§5§r' - ' y5 ') = #dialogtext))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 1.16,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1.6,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#dialogtext",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "fit_6": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#dialogtext - '§e§6§r' - ' y6 ') = #dialogtext))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 1.04,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1.6,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#dialogtext",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "fit_7": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#dialogtext - '§e§7§r' - ' y7 ') = #dialogtext))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 0.9,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1.6,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#dialogtext",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "fit_8": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#dialogtext - '§e§8§r' - ' y8 ') = #dialogtext))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 0.77,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1.6,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#dialogtext",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "fit_9": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#dialogtext - '§e§9§r' - ' y9 ') = #dialogtext))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 0.62,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1.6,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#dialogtext",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "size_0": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#dialogtext - '§s§0§r' - 'q1 s0]' - 'q2 s0]' - 'q3 s0]' - 'q4 s0]' - 'q5 s0]' - 'q6 s0]') = #dialogtext))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_size": "large",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            0,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "100% - 8px",
+            "default"
+          ],
+          "text": "#dialogtext",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "size_1": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#dialogtext - '§s§1§r' - 'q1 s1]' - 'q2 s1]' - 'q3 s1]' - 'q4 s1]' - 'q5 s1]' - 'q6 s1]') = #dialogtext))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            0,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "100% - 8px",
+            "default"
+          ],
+          "text": "#dialogtext",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "size_2": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#dialogtext - '§s§2§r' - 'q1 s2]' - 'q2 s2]' - 'q3 s2]' - 'q4 s2]' - 'q5 s2]' - 'q6 s2]') = #dialogtext))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_size": "small",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            0,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "100% - 8px",
+            "default"
+          ],
+          "text": "#dialogtext",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      }
+    ],
+    "layer": 3,
+    "offset": [
+      0,
+      14
+    ],
+    "size": [
+      68,
+      26
+    ],
+    "type": "panel"
+  },
+  "value_top": {
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "controls": [
+      {
+        "fit_0": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext",
+              "binding_type": "global"
+            },
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(((#title_text - '§d§0§u' - '§d§1§u' - '§d§2§u' - '§d§3§u' - '§d§4§u' - '§d§5§u' - '§d§6§u' - '§d§7§u' - '§d§8§u' - '§d§9§u') = #title_text) and (not ((#dialogtext - '§d§0§e' - ' x0 ') = #dialogtext)))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 2.2,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#title_text",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "own_0": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#title_text - '§d§0§u') = #title_text))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 2.2,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#title_text",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "fit_1": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext",
+              "binding_type": "global"
+            },
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(((#title_text - '§d§0§u' - '§d§1§u' - '§d§2§u' - '§d§3§u' - '§d§4§u' - '§d§5§u' - '§d§6§u' - '§d§7§u' - '§d§8§u' - '§d§9§u') = #title_text) and (not ((#dialogtext - '§d§1§e' - ' x1 ') = #dialogtext)))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 2.2,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            2,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#title_text",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "own_1": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#title_text - '§d§1§u') = #title_text))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 2.2,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            2,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#title_text",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "fit_2": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext",
+              "binding_type": "global"
+            },
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(((#title_text - '§d§0§u' - '§d§1§u' - '§d§2§u' - '§d§3§u' - '§d§4§u' - '§d§5§u' - '§d§6§u' - '§d§7§u' - '§d§8§u' - '§d§9§u') = #title_text) and (not ((#dialogtext - '§d§2§e' - ' x2 ') = #dialogtext)))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 1.9,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1.6,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#title_text",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "own_2": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#title_text - '§d§2§u') = #title_text))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 1.9,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1.6,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#title_text",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "fit_3": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext",
+              "binding_type": "global"
+            },
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(((#title_text - '§d§0§u' - '§d§1§u' - '§d§2§u' - '§d§3§u' - '§d§4§u' - '§d§5§u' - '§d§6§u' - '§d§7§u' - '§d§8§u' - '§d§9§u') = #title_text) and (not ((#dialogtext - '§d§3§e' - ' x3 ') = #dialogtext)))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 1.61,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1.6,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#title_text",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "own_3": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#title_text - '§d§3§u') = #title_text))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 1.61,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1.6,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#title_text",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "fit_4": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext",
+              "binding_type": "global"
+            },
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(((#title_text - '§d§0§u' - '§d§1§u' - '§d§2§u' - '§d§3§u' - '§d§4§u' - '§d§5§u' - '§d§6§u' - '§d§7§u' - '§d§8§u' - '§d§9§u') = #title_text) and (not ((#dialogtext - '§d§4§e' - ' x4 ') = #dialogtext)))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 1.3,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1.6,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#title_text",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "own_4": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#title_text - '§d§4§u') = #title_text))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 1.3,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1.6,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#title_text",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "fit_5": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext",
+              "binding_type": "global"
+            },
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(((#title_text - '§d§0§u' - '§d§1§u' - '§d§2§u' - '§d§3§u' - '§d§4§u' - '§d§5§u' - '§d§6§u' - '§d§7§u' - '§d§8§u' - '§d§9§u') = #title_text) and (not ((#dialogtext - '§d§5§e' - ' x5 ') = #dialogtext)))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 1.16,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1.6,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#title_text",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "own_5": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#title_text - '§d§5§u') = #title_text))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 1.16,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1.6,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#title_text",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "fit_6": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext",
+              "binding_type": "global"
+            },
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(((#title_text - '§d§0§u' - '§d§1§u' - '§d§2§u' - '§d§3§u' - '§d§4§u' - '§d§5§u' - '§d§6§u' - '§d§7§u' - '§d§8§u' - '§d§9§u') = #title_text) and (not ((#dialogtext - '§d§6§e' - ' x6 ') = #dialogtext)))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 1.04,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1.6,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#title_text",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "own_6": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#title_text - '§d§6§u') = #title_text))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 1.04,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1.6,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#title_text",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "fit_7": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext",
+              "binding_type": "global"
+            },
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(((#title_text - '§d§0§u' - '§d§1§u' - '§d§2§u' - '§d§3§u' - '§d§4§u' - '§d§5§u' - '§d§6§u' - '§d§7§u' - '§d§8§u' - '§d§9§u') = #title_text) and (not ((#dialogtext - '§d§7§e' - ' x7 ') = #dialogtext)))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 0.9,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1.6,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#title_text",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "own_7": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#title_text - '§d§7§u') = #title_text))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 0.9,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1.6,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#title_text",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "fit_8": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext",
+              "binding_type": "global"
+            },
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(((#title_text - '§d§0§u' - '§d§1§u' - '§d§2§u' - '§d§3§u' - '§d§4§u' - '§d§5§u' - '§d§6§u' - '§d§7§u' - '§d§8§u' - '§d§9§u') = #title_text) and (not ((#dialogtext - '§d§8§e' - ' x8 ') = #dialogtext)))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 0.77,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1.6,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#title_text",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "own_8": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#title_text - '§d§8§u') = #title_text))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 0.77,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1.6,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#title_text",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "fit_9": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext",
+              "binding_type": "global"
+            },
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(((#title_text - '§d§0§u' - '§d§1§u' - '§d§2§u' - '§d§3§u' - '§d§4§u' - '§d§5§u' - '§d§6§u' - '§d§7§u' - '§d§8§u' - '§d§9§u') = #title_text) and (not ((#dialogtext - '§d§9§e' - ' x9 ') = #dialogtext)))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 0.62,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1.6,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#title_text",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "own_9": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#title_text - '§d§9§u') = #title_text))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_scale_factor": 0.62,
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            1.6,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "default",
+            "default"
+          ],
+          "text": "#title_text",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "size_0": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext",
+              "binding_type": "global"
+            },
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#dialogtext - '§s§0§r' - 'q1 s0]' - 'q2 s0]' - 'q3 s0]' - 'q4 s0]' - 'q5 s0]' - 'q6 s0]') = #dialogtext))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_size": "large",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            0,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "100% - 8px",
+            "default"
+          ],
+          "text": "#title_text",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "size_1": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext",
+              "binding_type": "global"
+            },
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#dialogtext - '§s§1§r' - 'q1 s1]' - 'q2 s1]' - 'q3 s1]' - 'q4 s1]' - 'q5 s1]' - 'q6 s1]') = #dialogtext))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_size": "normal",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            0,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "100% - 8px",
+            "default"
+          ],
+          "text": "#title_text",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      },
+      {
+        "size_2": {
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "bindings": [
+            {
+              "binding_name": "#dialogtext",
+              "binding_type": "global"
+            },
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#dialogtext - '§s§2§r' - 'q1 s2]' - 'q2 s2]' - 'q3 s2]' - 'q4 s2]' - 'q5 s2]' - 'q6 s2]') = #dialogtext))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "font_size": "small",
+          "font_type": "smooth",
+          "layer": 3,
+          "localize": false,
+          "offset": [
+            0,
+            0
+          ],
+          "shadow": true,
+          "size": [
+            "100% - 8px",
+            "default"
+          ],
+          "text": "#title_text",
+          "text_alignment": "center",
+          "type": "label"
+        }
+      }
+    ],
+    "layer": 3,
+    "offset": [
+      0,
+      14
+    ],
+    "size": [
+      68,
+      26
+    ],
+    "type": "panel"
+  }
+}

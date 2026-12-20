@@ -1,0 +1,13 @@
+name: "Upgrader"
+version: "1.0.0"
+api: "1.0.0"
+author: SocialMoods
+main: ru.SocialMoods.Upgrader.UpgraderPlugin
+depend:
+  - "FormConstructor"
+  - "EconomyAPI"
+permissions:
+  upgrader.command:
+    default: true
+  upgrader.admin:
+    default: op

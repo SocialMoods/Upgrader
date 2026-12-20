@@ -1,0 +1,7 @@
+{
+  "ui_defs": [
+    "ui/upgrader/npc_menu.json",
+    "ui/upgrader/npc_slots.json",
+    "ui/upgrader/npc_wheel.json"
+  ]
+}

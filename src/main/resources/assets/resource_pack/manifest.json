@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "Интерфейс апгрейдера",
+    "min_engine_version": [
+      1,
+      20,
+      40
+    ],
+    "name": "Upgrader",
+    "uuid": "948f4262-0938-4a2d-b6ae-51fca2375dd1",
+    "version": [
+      1,
+      0,
+      3
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "247d63e1-7a29-4edb-ab44-6f32f7d8f09e",
+      "version": [
+        1,
+        0,
+        3
+      ]
+    }
+  ]
+}
