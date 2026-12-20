@@ -43,6 +43,7 @@ import ru.SocialMoods.Upgrader.dialogue.DialogueCodec;
 import ru.SocialMoods.Upgrader.service.UpgraderService;
 
 public class UpgraderListener implements Listener {
+
     @EventHandler(priority = EventPriority.NORMAL, ignoreCancelled = true)
     public void onPacket(DataPacketReceiveEvent event) {
         if (!(event.getPacket() instanceof NPCRequestPacket packet)) return;
